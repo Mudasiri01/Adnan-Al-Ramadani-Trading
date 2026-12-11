@@ -18,13 +18,13 @@
 /* Tablets (max-width: 991px) */
 @media (max-width: 991px) {
   .site-header {
-    --header-height: 72px;
+    --header-height: 84px;
   }
 
   .brand-logo img {
-    height: 58px;
-    width: 58px;
-    max-width: 58px;
+    height: 68px;
+    width: 68px;
+    max-width: 68px;
   }
 
   .nav-menu {
@@ -200,10 +200,14 @@
     padding-right: 1.15rem;
   }
 
+  .site-header {
+    --header-height: 78px;
+  }
+
   .brand-logo img {
-    height: 52px;
-    width: 52px;
-    max-width: 52px;
+    height: 72px;
+    width: 72px;
+    max-width: 72px;
   }
 
   .hero-title {
@@ -262,9 +266,9 @@
   }
 
   .brand-logo img {
-    height: 46px;
-    width: 46px;
-    max-width: 46px;
+    height: 64px;
+    width: 64px;
+    max-width: 64px;
   }
 
   .hero-value-item {
