@@ -143,6 +143,14 @@
     grid-template-columns: 1fr;
   }
 
+  .gallery-item {
+    height: 240px;
+  }
+
+  .gallery-item img {
+    object-position: center;
+  }
+
   .footer-top {
     grid-template-columns: 1fr;
     gap: 2rem;
