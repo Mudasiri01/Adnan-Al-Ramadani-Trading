@@ -190,6 +190,7 @@ const translations = {
     footer_contact_info: "معلومات التواصل",
     footer_address_val: "محافظة مسقط، سلطنة عمان",
     footer_rights: "جميع الحقوق محفوظة © {year} شركة عدنان الرمضاني للتجارة.",
+    footer_credit: "تصميم وتطوير",
     footer_category_note: "تنظيف المنازل والكنب ومكافحة الآفات.",
 
     // About Page Specific
@@ -445,6 +446,7 @@ const translations = {
     footer_contact_info: "Contact Details",
     footer_address_val: "Muscat, Sultanate of Oman",
     footer_rights: "All rights reserved © {year} Adnan Al Ramadani Trading.",
+    footer_credit: "Designed & Developed by",
     footer_category_note: "House and sofa cleaning, plus pest control.",
 
     // About Page Specific

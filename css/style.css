@@ -1662,6 +1662,18 @@ html[dir="rtl"] .gallery-zoom-icon {
   color: #7A8E84;
 }
 
+.footer-bottom a {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-badge {
   display: inline-block;
   padding: 0.25rem 0.65rem;
