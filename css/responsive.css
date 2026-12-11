@@ -22,9 +22,9 @@
   }
 
   .brand-logo img {
-    height: 68px;
-    width: 68px;
-    max-width: 68px;
+    height: 78px;
+    width: 78px;
+    max-width: 78px;
   }
 
   .nav-menu {
@@ -201,13 +201,13 @@
   }
 
   .site-header {
-    --header-height: 78px;
+    --header-height: 88px;
   }
 
   .brand-logo img {
-    height: 72px;
-    width: 72px;
-    max-width: 72px;
+    height: 82px;
+    width: 82px;
+    max-width: 82px;
   }
 
   .hero-title {
@@ -266,9 +266,9 @@
   }
 
   .brand-logo img {
-    height: 64px;
-    width: 64px;
-    max-width: 64px;
+    height: 70px;
+    width: 70px;
+    max-width: 70px;
   }
 
   .hero-value-item {
