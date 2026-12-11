@@ -33,8 +33,8 @@ const translations = {
     topbar_call_us: "اتصل بنا:",
 
     // Hero Section
-    hero_title: "تنظيف المنازل والكنب ومكافحة الحشرات في مسقط",
-    hero_desc: "نقدم خدمات موثوقة لتنظيف المنازل والكنب ومكافحة الآفات للمنازل والمنشآت التجارية.",
+    hero_title: "شركة تنظيف المنازل وخدمات مكافحة الحشرات في مسقط",
+    hero_desc: "نقدم خدمات تنظيف المنازل الاحترافية وحلول مكافحة الحشرات والآفات للمنازل والمنشآت التجارية.",
     hero_cta_services: "استكشف خدماتنا",
     hero_cta_whatsapp: "تواصل عبر واتساب",
     hero_feature_1: "مبيدات آمنة وبدون روائح",
@@ -288,8 +288,8 @@ const translations = {
     topbar_call_us: "Call Us:",
 
     // Hero Section
-    hero_title: "House & Sofa Cleaning and Pest Control in Muscat",
-    hero_desc: "Reliable house and sofa cleaning, alongside pest control for homes and businesses.",
+    hero_title: "House Cleaning Company & Pest Control Services",
+    hero_desc: "Professional house cleaning and reliable pest control solutions for homes and businesses in Muscat.",
     hero_cta_services: "Explore Our Services",
     hero_cta_whatsapp: "WhatsApp Us Directly",
     hero_feature_1: "Safe & Odorless Treatments",
